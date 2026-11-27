@@ -8,16 +8,16 @@
 
 ## 🚀 Live
 
-| Homepage | Zen Temple | Company |
+| Homepage | Zen site | Company |
 | --- | --- | --- |
-| [sethfengli.com](https://sethfengli.com) | [zen.sethfengli.com](https://zen.sethfengli.com) · 慧灯禅院 | [fengtech.com.au](https://www.fengtech.com.au/) |
+| [sethfengli.com](https://sethfengli.com) | [zen.sethfengli.com](https://zen.sethfengli.com) · 如是 | [fengtech.com.au](https://www.fengtech.com.au/) |
 
 ## 📖 About the site (本站说明)
 
 A fast, bilingual (EN/中) **Jekyll + GitHub Pages** homepage in a cool "deep space HUD" style —
 indigo × cyan × teal on a crisp paper ground, grand Sora headlines, animated aurora background,
 star field, scroll reveals, a live "Matrix rain" code panel, on-demand previews of the two
-ventures (Feng Tech + Hui Deng Zen Temple), and day/night themes.
+ventures (Feng Tech + As It Is), and day/night themes.
 
 - **Language** defaults to the browser's language (`zh*` → 中文, otherwise English); the toggle is persisted in `localStorage`.
 - **Theme** defaults from the browser's local time (06:00–18:00 → light, otherwise night); the manual toggle overrides it.
@@ -25,7 +25,7 @@ ventures (Feng Tech + Hui Deng Zen Temple), and day/night themes.
 
 双语（EN/中）的 **Jekyll + GitHub Pages** 个人主页：冷静的「深空 HUD」风格——靛蓝 × 青蓝 × 松石绿、
 清爽纸感底色、Sora 大字标题、极光动画背景、星野粒子、滚动渐入、「黑客帝国」式动态代码面板、
-两个事业（Feng Tech 与慧灯禅院）的按需实时预览，以及明/暗主题。
+两个事业（Feng Tech 与如是）的按需实时预览，以及明/暗主题。
 
 - **语言** 默认跟随浏览器语言（`zh*` → 中文，其余英文）；用户选择存入 `localStorage`。
 - **主题** 默认按浏览器本地时间（06:00–18:00 白天 / 其余夜晚）；手动切换可覆盖默认值。
@@ -46,7 +46,7 @@ SethLee/                              # ← Jekyll source root (the .git directo
 │   ├── career.html            #   glance strip + timeline (DASH → earlier roles → education)
 │   ├── stack.html             #   tech stack groups
 │   ├── projects.html          #   selected work + open source repo links
-│   ├── ventures.html          #   Feng Tech + Zen Temple (lazy sandboxed live previews)
+│   ├── ventures.html          #   Feng Tech + As It Is (lazy sandboxed live previews)
 │   ├── ai.html                #   AI direction + "Now & Next" (this file ages on purpose)
 │   ├── browser-frame.html     #   reusable browser-mockup partial (loads its iframe on demand)
 │   ├── insights.html          #   Zen × Code reflections + 定场诗 / Matrix panel

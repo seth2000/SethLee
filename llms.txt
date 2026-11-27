@@ -10,7 +10,8 @@
 - Former CTO, AME Group — started the company's AI research group (NLP / BERT extraction of
   financial tables from unstructured PDFs) and led an ML GIS data-mining system.
 - Founder of Feng Tech (fengtech.com.au), a Sydney IT services company.
-- Creator of Hui Deng Zen Temple (zen.sethfengli.com), a digital Buddhist practice site.
+- Creator of As It Is (如是, zen.sethfengli.com), a bilingual Buddhist reading and
+  quiet-sitting site.
 - Master of Engineering, Computer Application Engineering (AI & Data Mining), Xiangtan University.
 
 ## Verified work
