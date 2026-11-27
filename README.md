@@ -140,10 +140,10 @@ month the whole page was rewritten for the same reason. These rules keep it that
 
 This page is meant to be revised, not framed. **It is reviewed regularly — a full pass every
 quarter, a light one most months** (the light pass only moves the "next 90 days" list and the
-revision stamp; it does not rewrite prose that has not changed). The review
-prompt lives outside the published site, in `../prompts/quarterly-self-review.md` (English and
-中文). Start the session with it; it tells the agent to read before writing, judge the copy as an
-editor, ask what actually happened, and then edit under these rules.
+revision stamp; it does not rewrite prose that has not changed). The review prompt lives outside
+the published site, at `../prompts/quarterly-self-review.md` — one page, six steps, 中文, with the
+numbers of record and the open ledger. Start a review session by reading that file (the
+`sethlee-homepage` skill points at it too), so it works without anyone pasting the prompt.
 
 The mechanics of a content change:
 
